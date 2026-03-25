@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "PintaKids",
+    "slug": "pintakids",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": { "backgroundColor": "#FFE066" },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pintakids.app"
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#FFE066" },
+      "package": "com.pintakids.app"
+    },
+    "plugins": ["expo-haptics"]
+  }
+}
